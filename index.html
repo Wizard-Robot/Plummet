@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plummet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="top-bar">
+      <div>
+        <h1>Plummet</h1>
+        <p id="statusText">Press Enter or click Start to begin.</p>
+      </div>
+      <div class="score-board">
+        <div id="depthCounter" class="depth-counter">Depth: 0m</div>
+        <div id="highScoreCounter" class="depth-counter">Best: 0m</div>
+      </div>
+    </header>
+
+    <section class="game-area">
+      <canvas id="gameCanvas" width="900" height="600" aria-label="Plummet falling cave game"></canvas>
+
+      <div id="screenPanel" class="screen-panel">
+        <h2 id="screenTitle">Plummet</h2>
+        <p id="screenMessage">Fall bravely. Land questionably.</p>
+
+        <ul id="screenInstructions">
+          <li>Move: A/D or Left/Right Arrow</li>
+          <li>Avoid rocks</li>
+          <li>Infinite Mode: fall as deep as you can</li>
+        </ul>
+
+        <button id="startButton" type="button">Start</button>
+      </div>
+    </section>
+
+    <footer class="help-text">
+      Infinite Mode. Controls: A/D or Left/Right arrows. Press R to restart after a crash.
+    </footer>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #f4efe6;
+  background: #101313;
+  display: grid;
+  place-items: center;
+}
+
+.game-shell {
+  width: min(960px, 100vw);
+  padding: 16px;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: 0;
+}
+
+p,
+.help-text {
+  margin: 4px 0 0;
+  color: #c9c5b8;
+  line-height: 1.4;
+}
+
+.score-board {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.depth-counter {
+  min-width: 132px;
+  padding: 10px 14px;
+  border: 2px solid #526054;
+  border-radius: 6px;
+  color: #fff5dc;
+  background: #1b211d;
+  font-weight: 700;
+  text-align: center;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 16px;
+  color: #1c1b16;
+  background: #e8bb56;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ffd182;
+}
+
+.game-area {
+  position: relative;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  max-height: 72vh;
+  aspect-ratio: 3 / 2;
+  border: 3px solid #526054;
+  background: #16201d;
+}
+
+.screen-panel {
+  position: absolute;
+  inset: 3px;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 14px;
+  padding: 24px;
+  color: #fff5dc;
+  background: rgba(13, 17, 16, 0.84);
+  text-align: center;
+}
+
+.screen-panel.hidden {
+  display: none;
+}
+
+.hidden {
+  display: none;
+}
+
+.screen-panel h2 {
+  margin: 0;
+  font-size: 52px;
+  letter-spacing: 0;
+}
+
+.screen-panel p {
+  margin: 0;
+  color: #f1d4a2;
+  font-size: 20px;
+}
+
+.screen-panel ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  color: #f4efe6;
+  list-style: none;
+  line-height: 1.5;
+}
+
+.help-text {
+  text-align: center;
+  margin-top: 10px;
+}
+
+@media (max-width: 560px) {
+  .top-bar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .score-board {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .depth-counter {
+    flex: 1;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  .screen-panel h2 {
+    font-size: 36px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
